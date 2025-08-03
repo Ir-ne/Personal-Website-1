@@ -1,14 +1,72 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
 /* STYLE SECTIONING TAGS */
 body {
- background-color: lightcyan; 
+ background-color: #5B5E73; 
 }
 
 /* STYLE TEXT */
 
 h1 {
-  color: navy;
+  color: #899ABE;
+  font-family: "Lora", Cyreal;
+  font-size: 50px;
+  padding-top: 0.5cm;
+  padding-bottom: 0.25cm;
 }
 
-/* STYLE IMAGES */
+h2 {
+  color: #899ABE;
+  font-family: "Lora",
+    Cyreal;
+  text-align: left;
+  font-size: 50px;
+  
+}
 
+h3 {
+  color: #ECE3DF;
+  font-family: "Lora", Cyreal;
+  font-size: 30px;
+  padding-top: 0.2cm;
+  padding-bottom: 0.2cm;
+}
+p {
+  color: white;
+  font-family: "Lora", Cyreal;
+  text-align: left;
+
+  font-size: 20px;
+  /* search if you want to add this
+  text-decoration: pink;
+  font-weight: 1line-     height: 5px;0px; 
+  
+  */
+}
+/* STYLE IMAGES */
+main {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-left: 10%;
+  margin-right: 10%;
+img {
+  max-width: 100%;
+  max-height: 100%; /*can be px*/
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-top: 1cm;
+}
 /* STYLE NAV BAR */
+a {
+  color: #d4e3fe;
+}
+  /* */
+.img {
+  border-radius: 20%;  
+}
+#medescrpt {
+     color: #ECE3DF; 
+   }
