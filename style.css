@@ -52,6 +52,7 @@ main {
   margin-bottom: 0;
   margin-left: 10%;
   margin-right: 10%;
+}
 img {
   max-width: 100%;
   max-height: 100%; /*can be px*/
@@ -60,8 +61,31 @@ img {
   margin-top: 1cm;
 }
 /* STYLE NAV BAR */
-a {
+a { /* Here is my FAVORITE WEBSITE*/
   color: #d4e3fe;
+}
+ul {
+  list-style-type: none;
+  background-color: #5B5E73;
+  overflow: hidden;
+  padding: 0.25cm;
+}
+li {
+  display: inline; /*or block*/
+}
+li a { 
+  text-decoration: none; 
+  color: #d4e3fe;
+  font-size: 0.5cm;
+  padding: 1cm;
+  
+}
+li a:hover {
+  background-color: #899ABE;
+}
+img:hover {
+  border-color: blue;
+  
 }
   /* */
 .img {
@@ -70,3 +94,4 @@ a {
 #medescrpt {
      color: #ECE3DF; 
    }
+
