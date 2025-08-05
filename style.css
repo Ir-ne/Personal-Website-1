@@ -101,7 +101,7 @@ img:hover {
 .img-container {
   position:relative;
   display: inline-block;
-  width: 45%
+  width: 45%;
   margin: 5px;
 }
 .hover-text {
