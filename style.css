@@ -98,15 +98,21 @@ img:hover {
      color: #ECE3DF; 
    }
 
+.img-container {
+  position:relative;
+  display: inline-block;
+  width: 50%
+  margin: 10px;
+}
 .hover-text {
   opacity: 0;
   position:absolute;
+  
+  text-align: center;
 }
 .img-container:hover .hover-text {
     opacity: 1;
   
 
 }
-.img-container {
-  position:relative;
-}
+
