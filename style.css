@@ -91,7 +91,7 @@ img:hover {
   /* */
 .img {
   display: inline-block;
-  width: 30%;
+  width: 45%;
   border-radius: 20%;  
 }
 #medescrpt {
@@ -101,8 +101,8 @@ img:hover {
 .img-container {
   position:relative;
   display: inline-block;
-  width: 50%
-  margin: 10px;
+  width: 45%
+  margin: 5px;
 }
 .hover-text {
   opacity: 0;
